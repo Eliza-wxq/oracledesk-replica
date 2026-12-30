@@ -1,0 +1,13 @@
+{
+  "name": "oracledesk-replica",
+  "version": "1.0.0",
+  "description": "今日宜：塔罗、星盘、灵签、预言之书与许愿树的本地复刻版",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
